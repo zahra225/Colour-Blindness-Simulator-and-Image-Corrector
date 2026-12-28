@@ -1,7 +1,6 @@
 # Colour-Blindness-Simulator-and-Image-Corrector
-# ColourLens
 
-A MATLAB tool that simulates color vision deficiencies and applies daltonization (color correction) to make lost color differences easier to see. Built as a Digital Image Processing project.
+**ColourLens** is a MATLAB tool that simulates color vision deficiencies and applies daltonization (color correction) to make lost color differences easier to see. Built as a Digital Image Processing project.
 
 ## Features
 
